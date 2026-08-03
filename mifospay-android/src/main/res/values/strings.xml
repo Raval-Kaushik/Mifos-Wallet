@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright 2024 Mifos Initiative
+
+    This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+    If a copy of the MPL was not distributed with this file,
+    You can obtain one at https://mozilla.org/MPL/2.0/.
+
+    See https://github.com/openMF/mobile-wallet/blob/master/LICENSE.md
+-->
+<resources>
+    <string name="app_name">savMoney</string>
+    <string name="home">Home</string>
+    <string name="payments">Payments</string>
+    <string name="finance">Finance</string>
+    <string name="profile">Profile</string>
+    <string name="not_connected">⚠️ You aren’t connected to the internet</string>
+    <string name="faq">FAQ</string>
+    <string name="this_app_cannot_run_with_developer_options">This app cannot run with Developer Options enabled. Please disable Developer Options in your device settings and return to the app.</string>
+    <string name="rooted_device_error">This app cannot run on rooted devices due to security concerns. Please use a non-rooted device to access the application.</string>
+    <string name="rooted_device_title">Rooted Device Detected</string>
+    <string name="exit_app">Exit App</string>
+</resources>

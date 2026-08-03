@@ -1,0 +1,64 @@
+package com.metagridrpt.savmoney.feature.payments
+
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.pager.rememberPagerState
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
+import com.metagridrpt.savmoney.core.ui.MifosScrollableTabRow
+import com.metagridrpt.savmoney.core.ui.utility.TabContent
+import org.jetbrains.compose.ui.tooling.preview.Preview
+
+@Composable
+fun PaymentsRoute(
+    tabContents: List<TabContent>,
+    modifier: Modifier = Modifier,
+) {
+    PaymentScreenContent(
+        tabContents = tabContents,
+        modifier = modifier,
+    )
+}
+
+@Composable
+private fun PaymentScreenContent(
+    tabContents: List<TabContent>,
+    modifier: Modifier = Modifier,
+) {
+    val pagerState = rememberPagerState(pageCount = { tabContents.size })
+
+    val keyboardController = LocalSoftwareKeyboardController.current
+    LaunchedEffect(
+        pagerState.currentPage,
+    ) {
+        keyboardController?.hide()
+    }
+
+    Column(
+        modifier = modifier
+            .fillMaxSize(),
+    ) {
+        MifosScrollableTabRow(
+            tabContents = tabContents,
+            pagerState = pagerState,
+        )
+    }
+}
+
+enum class PaymentsScreenContents {
+    SEND,
+    REQUEST,
+    HISTORY,
+    SI,
+    INVOICES,
+}
+
+@Preview
+@Composable
+private fun PaymentsScreenPreview() {
+    PaymentScreenContent(
+        tabContents = emptyList(),
+    )
+}

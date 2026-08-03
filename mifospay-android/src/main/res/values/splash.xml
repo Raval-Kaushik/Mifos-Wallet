@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright 2024 Mifos Initiative
+
+    This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+    If a copy of the MPL was not distributed with this file,
+    You can obtain one at https://mozilla.org/MPL/2.0/.
+
+    See https://github.com/openMF/mobile-wallet/blob/master/LICENSE.md
+-->
+<resources>
+
+    <style name="Theme.MifosSplash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#FFFEFEFE</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_round_logo</item>
+        <item name="postSplashScreenTheme">@style/AppTheme</item>
+        <item name="windowSplashScreenAnimationDuration">10</item>
+    </style>
+
+    <style name="AppTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:statusBarColor">#FFFDFDF5</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+
+    <!-- Custom dialog style that matches the app's theme -->
+    <style name="MifosPayDialogTheme" parent="ThemeOverlay.AppCompat.Dialog.Alert">
+        <item name="colorAccent">#FF009688</item>  <!-- Button color -->
+        <item name="android:background">#FFFFFFFF</item>  <!-- Dialog background -->
+        <item name="android:textColorPrimary">#FF212121</item>  <!-- Title and message color -->
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+</resources>
